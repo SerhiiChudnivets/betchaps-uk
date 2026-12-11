@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"i9ol-hFS2elvWa-76hxZehh30ti-qCMl0V5BLkPjTok\" />\n<link rel=\"canonical\" href=\"https://betchaps.uk/\">\n\n",
   "template": "tupchiy",
   "language_code": "en-GB",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
@@ -700,8 +700,8 @@
     }
   ],
   "url": "betchaps.uk",
-  "_generated_at": "2026-12-11T12:29:33.452Z",
+  "_generated_at": "2026-12-11T12:33:49.755Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-11T12:29:34.253Z",
-  "_deploy_trigger": "05km2"
+  "_last_deploy": "2026-12-11T12:33:50.505Z",
+  "_deploy_trigger": "k7jvh"
 }
